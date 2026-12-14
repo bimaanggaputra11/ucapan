@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Admin - Daftar Ucapan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="kartu lebar">
+    <h1>Daftar Ucapan</h1>
+    <form id="formLogin">
+      <label for="password">Password admin</label>
+      <input type="password" id="password" required>
+      <button type="submit">Masuk</button>
+    </form>
+    <section id="panel" hidden>
+      <p id="jumlah"></p>
+      <button type="button" id="muatUlang">Muat ulang</button>
+      <ul id="daftar"></ul>
+    </section>
+    <p id="status" role="status"></p>
+  </main>
+  <script src="config.js"></script>
+  <script src="admin.js"></script>
+</body>
+</html>
