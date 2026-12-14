@@ -1,2 +1,2 @@
 // Ganti dengan URL Web App dari Google Apps Script (akhirannya /exec)
-const API_URL = "https://script.google.com/macros/s/AKfycbyb0j7SQnKTY9OMvrhvpwtoojfjPJnEk3tcIlXUTa39MciH86-vENCR89pJWtHI2PQs/exec";
+const API_URL = "https://script.google.com/macros/s/AKfycbxGOkEw4JJnMx3LMvfbgap2vCaYTu3IKkb4mK0dJYhGwtHZYRyvlaxyXjd9lweBQerp/exec";
